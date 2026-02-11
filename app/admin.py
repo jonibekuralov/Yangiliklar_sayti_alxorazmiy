@@ -8,7 +8,7 @@ from app.models import News, Category
 # admin.site.register(News)
 # admin.site.register(Category)
 
-
+# 2-usul
 @admin.register(News)
 class NewsAdmin(admin.ModelAdmin):
     list_display = ['title', 'slug', 'publish_time', 'status', 'category']
